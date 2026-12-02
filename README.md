@@ -4,6 +4,17 @@
 
 [Launch the demo](https://stephaniehapp.github.io/onboarding-platform/) · [Full portfolio](https://stephaniehapp.github.io/) · Part of my [AI Talent Lab](https://github.com/stephaniehapp)
 
+![Screenshot of the demo](screenshot.png)
+
+## At a glance
+
+| | |
+|---|---|
+| **My role** | Designed and built the journey in Lovable, then moved it to ChangeEngine |
+| **Who uses it** | Every new hire and their leader |
+| **Impact** | Every new hire's leader gets a How to Lead Me guide, and every function gets a consistent pathway |
+| **Status** | Live |
+
 ## The problem
 
 Onboarding felt like paperwork. New hires started without knowing why they were chosen, and leaders had to guess how each person works best.
